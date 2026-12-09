@@ -7,5 +7,7 @@ cask "gapbar" do
   desc "Adjust the gaps between menu bar icons"
   homepage "https://github.com/SandroRaV/gapbar"
 
+  depends_on macos: :tahoe
+
   app "Gapbar.app"
 end
