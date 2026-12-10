@@ -1,8 +1,8 @@
 cask "gapbar" do
-  version "0.1.2"
-  sha256 "77109b9f41d4614242d0030cd2c97a6b5852b69956a166c360e5aa274b458f59"
+  version "0.1.4"
+  sha256 "d4065c9486f4d50171808efff10e541dc54f4ef5b80509361774d1a3a8cbfd2a"
 
-  url "https://github.com/SandroRaV/gapbar/releases/download/v0.1.2/Gapbar-0.1.2.zip"
+  url "https://github.com/SandroRaV/gapbar/releases/download/v0.1.4/Gapbar-0.1.4.zip"
   name "Gapbar"
   desc "Adjust the gaps between menu bar icons"
   homepage "https://github.com/SandroRaV/gapbar"
